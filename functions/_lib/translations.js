@@ -212,5 +212,9 @@ export default {
   "Sorry I Lied: one sound, different videos": "Sorry I lied — ролики под общий звук",
   "This Generation: a dance to a shared sound": "This Generation — танец под общий звук",
   "Wassup: dancers take turns in front": "Wassup — танцоры по очереди выходят к камере",
-  "To Wassup, dancers step forward in turn while the others keep the rhythm in the back. Everyone then forms a line for a shared accent before splitting up again.": "Под Wassup танцоры по очереди выходят вперёд, остальные держат ритм сзади. Затем все собираются в ряд на общий акцент и снова расходятся."
+  "To Wassup, dancers step forward in turn while the others keep the rhythm in the back. Everyone then forms a line for a shared accent before splitting up again.": "Под Wassup танцоры по очереди выходят вперёд, остальные держат ритм сзади. Затем все собираются в ряд на общий акцент и снова расходятся.",
+  "Bop Like This dance": "Bop Like This",
+  "Dancers bounce in place and raise bent arms near their heads. Solo and duo versions keep the full body in frame.": "Под Bop Like This танцоры пружинят на месте и поднимают согнутые руки к голове. Связку снимают по одному или в паре, держа фигуру целиком в кадре.",
+  "2027 fireworks portrait": "Портрет на фоне 2027 и фейерверков",
+  "A portrait becomes a short clip with oversized 2027 lettering behind the subject, followed by fireworks. Creators switch the setting between a waterfront, a car, and a mountain.": "Фото превращают в короткое видео. За героем появляются крупные цифры 2027, а затем вспыхивают фейерверки. Сцену переносят на набережную, к машине или в горы."
 };
